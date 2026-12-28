@@ -40,7 +40,7 @@ export function MobileNav({ open, onClose }: { open: boolean; onClose: () => voi
         >
           <div className="flex h-[72px] shrink-0 items-center justify-between border-b border-[var(--border-hairline)] px-6">
             <Link href="/" onClick={onClose} className="flex items-center gap-2.5 rounded-[6px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent)]">
-              <Image src="/images/villeto-v.png" alt="" width={28} height={31} className="h-[31px] w-[28px]" priority />
+              <Image src="/images/Villeto.svg" alt="" width={36} height={28} className="h-[28px] w-auto" priority />
               <span className="text-[19px] font-semibold text-[var(--text-primary)]">{brand.name}</span>
             </Link>
             <div className="flex items-center gap-2">

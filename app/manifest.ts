@@ -12,9 +12,9 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#0ea894",
     icons: [
       {
-        src: "/images/villeto-v.png",
+        src: "/images/Villeto.svg",
         sizes: "any",
-        type: "image/png",
+        type: "image/svg+xml",
       },
     ],
   };

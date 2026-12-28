@@ -23,8 +23,8 @@ export const metadata: Metadata = {
   applicationName: "Villeto",
   category: "finance",
   icons: {
-    icon: "/images/villeto-v.png",
-    apple: "/images/villeto-v.png",
+    icon: "/images/Villeto.svg",
+    apple: "/images/Villeto.svg",
   },
   title: {
     default: "Villeto — Spend Management, Procurement & AP Platform",
