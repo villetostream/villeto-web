@@ -89,7 +89,7 @@ export function Header() {
       >
         <Container className={`flex items-center justify-between transition-[height] duration-200 ${scrolled ? "h-[64px]" : "h-[72px]"}`}>
           <Link href="/" className="flex shrink-0 items-center gap-2.5 rounded-[6px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent)]">
-            <Image src="/images/villeto-v.png" alt="" width={28} height={31} className="h-[31px] w-[28px]" priority />
+            <Image src="/images/Villeto.svg" alt="" width={36} height={28} className="h-[28px] w-auto" priority />
             <span className="text-[19px] font-semibold text-[var(--text-primary)]">{brand.name}</span>
           </Link>
 

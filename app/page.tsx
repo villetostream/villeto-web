@@ -29,7 +29,7 @@ const jsonLd = {
       "@type": "Organization",
       name: "Villeto",
       url: "https://villeto.com",
-      logo: "https://villeto.com/images/villeto-v.png",
+      logo: "https://villeto.com/images/Villeto.svg",
       sameAs: ["https://x.com/villeto_hq"],
       contactPoint: {
         "@type": "ContactPoint",
